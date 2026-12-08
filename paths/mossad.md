@@ -5,8 +5,6 @@
 
 Starting-agency branch. Protagonist codename **Hemlock** ("the Israeli Nazi Hunter"). **Unlocks only after finishing one campaign** (CIA or KGB) -- not available on a first playthrough. See `../factions/mossad.md` for the organization-level entity file; this file covers the branch-specific playthrough content.
 
-_source: LordRedStone Steam guide "Every tactical mission in the campaign" (2018-12); Phantom Doctrine Fandom Wiki (Timeline page) · capture: web_fetch · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
 ## What diverges from the other two paths
 
 1. Entirely different Chapter 1 missions: chemical weapons lab, optional journalist rescue, smugglers' base (optional kill Ramses, +50 XP), intercept Komodo & Abaddon (kill Komodo; 3 optional stealth objectives, 33 XP each). Finishing = *The Institute* -- 4.81% Steam rarity, the rarest story achievement in the base list (partly because it structurally requires a prior clear first).
@@ -16,7 +14,7 @@ _source: LordRedStone Steam guide "Every tactical mission in the campaign" (2018
 
 From Chapter 2 onward, converges with the other two paths into "The Cabal" -- the Ch3 Abaddon objective is the only confirmed Mossad-exclusive content past Chapter 1.
 
-_source: LordRedStone Steam guide "Every tactical mission in the campaign" (2018-12); Phantom Doctrine Fandom Wiki (Timeline page) · capture: web_fetch · enemy-tier: 3 · puzzle-tier: 0 · category: mainline · spoiler: story_
+_spoiler: story (mission content, handler identity) · progression (path-selection mechanic itself is spoiler: none) · enemy-tier: 3 for the reveal, 0 for the selection mechanic_
 
 ## Sources
 

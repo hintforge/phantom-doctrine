@@ -145,8 +145,6 @@ _source: deep-research P1 2026-08-18 · capture: web_fetch · confidence: medium
 
 "Licence to Kill" (British spelling), "Well-equipped" (hyphen, lowercase e), "Same, but Different" (comma), "Lootcrates are Forever" (one word "Lootcrates"), "The End? - Easy/Normal/Hard" (question mark + space-hyphen-space).
 
-_source: deep-research P1 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
-
 ## Achievement-name spoiler flag
 
 The 5 hidden entries (Once Bitten, Twice Shy / Rock the Boat / Communication Noise / Explosive Measures / Tip of the Iceberg) reveal mid/late mission beats by name alone -- treat the **names themselves** as `spoiler: late-game`, gated below enemy-tier 2, in addition to their trigger content. Verbatim spelling: "Once Bitten, Twice Shy" (comma).
