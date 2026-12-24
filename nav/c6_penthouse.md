@@ -1,4 +1,4 @@
-# Nav -- Retrieve the Iceberg Briefcase (Chicago office building, P2-added)
+# Nav -- Retrieve the Iceberg Briefcase (Chicago office building)
 
 **status:** research-integrated
 **last_reconciled:** 2026-08-18
@@ -24,7 +24,7 @@ To `c7_searstower` via edge `(c6_penthouse, c7_searstower)`. **Type:** story-gat
 
 ## Sequential gates
 
-1. **Observe Evelyn Pococke.** Named one-line observation target; no further characterization surfaced by P2 research -- stays generic, no entity file.
+1. **Observe Evelyn Pococke.** Named one-line observation target; no further characterization surfaced -- stays generic, no entity file.
 2. **Inspect the Beholder building.**
 3. **Assault the Chicago office.**
 4. **Turn off laser consoles one by one.**

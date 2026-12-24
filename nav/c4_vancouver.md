@@ -1,4 +1,4 @@
-# Nav -- Beholder Base in Vancouver (P2-added)
+# Nav -- Beholder Base in Vancouver
 
 **status:** research-integrated
 **last_reconciled:** 2026-08-18

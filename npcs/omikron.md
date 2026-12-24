@@ -20,7 +20,7 @@ Rescued via the Chapter 2 `c2_omikron` mission -- no further recruitment mechani
 
 ## Capabilities
 
-Not researched at P1.
+Not researched.
 
 ## Quests
 

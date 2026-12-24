@@ -11,7 +11,7 @@
 
 ## Current status
 
-First appears as an interception target in the Mossad Chapter-1 mission alongside Komodo (`mossad_c1_diplomatique`) -- only Komodo is confirmed killed there, Abaddon's Ch1 fate is not confirmed by P1 research. Recurs at the Chapter 3 houseboat mission (`c3_houseboat`), where the Mossad path gets an extra "Kill Abaddon" objective flagged as main but **not actually required** to complete the mission.
+First appears as an interception target in the Mossad Chapter-1 mission alongside Komodo (`mossad_c1_diplomatique`) -- only Komodo is confirmed killed there, Abaddon's Ch1 fate is not confirmed. Recurs at the Chapter 3 houseboat mission (`c3_houseboat`), where the Mossad path gets an extra "Kill Abaddon" objective flagged as main but **not actually required** to complete the mission.
 _spoiler: progression (existence) · enemy-tier: 1_ [Confirmed: 3 sources]
 
 ## Recruitment / Access
@@ -20,7 +20,7 @@ Not applicable -- hostile target, not recruitable.
 
 ## Capabilities
 
-Not researched at P1.
+Not researched.
 
 ## Quests
 
@@ -33,7 +33,7 @@ None confirmed bound to Abaddon by name in the P1 list.
 
 ## Combat
 
-Not researched at P1 -- no weakness/tactics detail beyond the objective's optional status.
+Not researched -- no weakness/tactics detail beyond the objective's optional status.
 
 ## Missability
 
@@ -41,7 +41,7 @@ The Ch3 "Kill Abaddon" objective is optional/skippable -- see `../sections/missa
 
 ## Status history
 
-Not researched at P1 -- unclear whether Abaddon's Ch1 encounter has a fixed outcome (captured, escaped, killed) carrying into Ch3, or whether the Ch3 appearance is a narratively-fresh encounter.
+Not researched -- unclear whether Abaddon's Ch1 encounter has a fixed outcome (captured, escaped, killed) carrying into Ch3, or whether the Ch3 appearance is a narratively-fresh encounter.
 
 ## See also
 

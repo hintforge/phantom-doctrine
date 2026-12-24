@@ -24,7 +24,7 @@ To `mossad_c1_smugglers` via edge `(mossad_c1_chemlab, mossad_c1_smugglers)`. **
 
 Gate-by-gate detail for the chemical weapons lab itself was not itemized by P2 research beyond its existence and file ID -- see the optional "Rescue journalist" side content below, which is documented as running alongside this leg of the Mossad opening.
 
-1. **Complete the chemical weapons lab objective** (detail not itemized at P2 -- flag as a gap if the player asks for gate-by-gate breakdown).
+1. **Complete the chemical weapons lab objective** (detail not itemized -- flag as a gap if the player asks for gate-by-gate breakdown).
 2. **Evacuate.**
    - `point_of_no_return:` chapter-bound
 

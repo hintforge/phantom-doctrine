@@ -3,7 +3,7 @@
 **status:** research-integrated
 **last_reconciled:** 2026-08-18
 
-**Confirmed present at P1:** grenades (frag / smoke / gas), medikits, lockpicks.
+**Confirmed present:** grenades (frag / smoke / gas), medikits, lockpicks.
 
 _source: deep-research P1 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 4 sources]
 

@@ -34,7 +34,7 @@ No achievement in the current list is confirmed bound to Turncoat by name.
 
 ## Combat
 
-Hostile encounter at `c6_turncoat`. No further tactical/weakness detail surfaced by P2 research.
+Hostile encounter at `c6_turncoat`. No further tactical/weakness detail surfaced.
 
 ## Missability
 

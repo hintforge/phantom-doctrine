@@ -19,7 +19,7 @@ Not applicable -- Valhalla is never recruitable.
 
 ## Capabilities
 
-Not researched at P1 -- no perk/ability profile.
+Not researched -- no perk/ability profile.
 
 ## Quests
 
@@ -31,7 +31,7 @@ Tied to *The End? - Easy/Normal/Hard* (finale-completion achievements; see `../a
 
 ## Combat
 
-**Final-boss fight.** No phase-by-phase mechanics or weakness detail surfaced at P1 -- deferred to P2/P3 or live-play. What P1 confirmed: the encounter is unavoidable and ends with Valhalla's death (no capture/brainwash option).
+**Final-boss fight.** No phase-by-phase mechanics or weakness detail surfaced -- deferred to P2/P3 or live-play. What P1 confirmed: the encounter is unavoidable and ends with Valhalla's death (no capture/brainwash option).
 _spoiler: story · enemy-tier: 3 (persona enforces "boss existence hidden" at enemy-tier 0 per `../warning_tiers.md` Tier 0, regardless of this file's content)_
 
 ## Missability

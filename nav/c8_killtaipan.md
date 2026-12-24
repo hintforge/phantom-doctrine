@@ -14,7 +14,7 @@ From `c7_iceberg` via edge `(c7_iceberg, c8_killtaipan)`, Extended campaign only
 
 ## Exit
 
-Extended-campaign epilogue: after this mission an epilogue begins immediately with a fixed team to eliminate the "ultimate mastermind" (achievement *The Whole Truth* / true ending). No named mastermind confirmed by P2 research.
+Extended-campaign epilogue: after this mission an epilogue begins immediately with a fixed team to eliminate the "ultimate mastermind" (achievement *The Whole Truth* / true ending). No named mastermind confirmed.
 
 ## Outgoing edges
 

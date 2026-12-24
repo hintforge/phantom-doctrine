@@ -54,7 +54,7 @@ Phantom Doctrine's strategic map / mission-select screen names each mission dire
 
 ### Flag the game's save mechanism on entry
 
-Phantom Doctrine uses quicksave/quickload (`F5`/`F9`) plus autosaves (`pdsauto*`, `pdtauto*` slots observed on disk) rather than in-mission checkpoints. Confirm exact autosave triggers during P1/P2 research.
+Phantom Doctrine uses quicksave/quickload (`F5`/`F9`) plus autosaves (`pdsauto*`, `pdtauto*` slots observed on disk) rather than in-mission checkpoints. Confirm exact autosave triggers.
 
 ### Hint format on mission entry
 

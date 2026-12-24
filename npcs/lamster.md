@@ -15,11 +15,11 @@ _spoiler: story · enemy-tier: 3_ [Confirmed: 2 sources, 1 language]
 
 ## Recruitment / Access
 
-Joins automatically as a story beat following the Tai-Pan arc (`c3_taipan_capture`) -- not a player-initiated recruitment action. Exact trigger mission/cutscene not itemized by P2 research.
+Joins automatically as a story beat following the Tai-Pan arc (`c3_taipan_capture`) -- not a player-initiated recruitment action. Exact trigger mission/cutscene not itemized.
 
 ## Capabilities
 
-Not itemized by P2 research.
+Not itemized.
 
 ## Quests
 

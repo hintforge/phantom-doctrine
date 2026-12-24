@@ -1,4 +1,4 @@
-# Nav -- Optional: Protect Polish Opposition Leaders (Gdansk, P2-added)
+# Nav -- Optional: Protect Polish Opposition Leaders (Gdansk)
 
 **status:** research-integrated
 **last_reconciled:** 2026-08-18

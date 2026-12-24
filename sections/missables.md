@@ -3,7 +3,7 @@
 **status:** research-integrated
 **last_reconciled:** 2026-08-18
 
-Aggregated catalog of every missable item, achievement, collectible, or environmental detail in the game -- the cross-cutting summary a player consults to answer "what am I about to lose if I leave this section?" Sourced from `missable: yes` overlay tags across the corpus during P1 ingestion.
+Aggregated catalog of every missable item, achievement, collectible, or environmental detail in the game -- the cross-cutting summary a player consults to answer "what am I about to lose if I leave this section?" Sourced from `missable: yes` overlay tags across the corpus.
 
 _source: deep-research P1 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 

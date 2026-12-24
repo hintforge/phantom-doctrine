@@ -21,7 +21,7 @@ Not recruitable -- a scripted handler character assigned automatically on the CI
 
 ## Capabilities
 
-Not researched at P1 -- pre-reveal handler role is narrative/support, not a combat or roster unit.
+Not researched -- pre-reveal handler role is narrative/support, not a combat or roster unit.
 
 ## Quests
 
@@ -34,7 +34,7 @@ Not directly name-bound to a specific achievement in the P1 list; the *Misplaced
 
 ## Combat
 
-Final confrontation happens at the Chapter 7 finale alongside the Valhalla fight. No phase/weakness detail surfaced at P1.
+Final confrontation happens at the Chapter 7 finale alongside the Valhalla fight. No phase/weakness detail surfaced.
 _spoiler: story · enemy-tier: 3_
 
 ## Missability

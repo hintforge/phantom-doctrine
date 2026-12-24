@@ -3,7 +3,7 @@
 **status:** research-integrated
 **last_reconciled:** 2026-08-18
 
-Organized by the game's actual in-game Options tabs (confirmed at P1): **Video, Audio, Interface, Gameplay.**
+Organized by the game's actual in-game Options tabs (confirmed): **Video, Audio, Interface, Gameplay.**
 
 ## Video
 
@@ -33,7 +33,7 @@ _source: deep-research P1 2026-08-18 (gamepressure official guide) · capture: w
 
 - Gamma (Video tab) -- brightens night-urban maps, most of the game.
 - Music/SFX sliders (Audio tab) -- lowering aids hearing incoming voice comms.
-- No colorblind-support, motion-blur, or controller-deadzone options surfaced by P1 research -- flag if found during play.
+- No colorblind-support, motion-blur, or controller-deadzone options surfaced -- flag if found during play.
 
 ## Sources
 

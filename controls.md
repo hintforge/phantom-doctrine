@@ -33,7 +33,7 @@ _source: deep-research P1 2026-08-18 (gamepressure) · capture: web_fetch · con
 
 _source: deep-research P1 2026-08-18 (gamepressure) · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 3 sources]
 
-**Unverified overlap (carried from Stage 0, not resolved by P1):** the source guide lists `E` for both "end round" and "rotate camera" -- these are likely two different bindable actions that happen to share a key in the source's table formatting, not an actual in-game conflict. Confirm against your own Options -> Interface -> Edit bindings screen and correct this entry once verified from a live session.
+**Unverified overlap (carried from Stage 0, not resolved):** the source guide lists `E` for both "end round" and "rotate camera" -- these are likely two different bindable actions that happen to share a key in the source's table formatting, not an actual in-game conflict. Confirm against your own Options -> Interface -> Edit bindings screen and correct this entry once verified from a live session.
 
 ## Facility management -- confirmed: no dedicated per-facility hotkeys
 
@@ -43,7 +43,7 @@ _source: deep-research P1 2026-08-18 (Steam Community discussion thread) · capt
 
 ## Common remaps players make
 
-Not surfaced by P1 research -- no notorious control-scheme friction found beyond the facility-hotkey request above. Revisit if in-play sessions turn up real friction points.
+Not surfaced -- no notorious control-scheme friction found beyond the facility-hotkey request above. Revisit if in-play sessions turn up real friction points.
 
 ## Known issue: attack freezes on the cutscene, shooter never fires
 

@@ -45,7 +45,7 @@ _source: deep-research P2 2026-08-18 · capture: web_fetch · confidence: high �
 
 ## Common confusions
 
-- The "traitor" killed here is background-dependent and not confidently named by P2 research -- don't assert an identity to the player; see `limitations.md` open gaps.
+- The "traitor" killed here is background-dependent and not confidently named -- don't assert an identity to the player; see `limitations.md` open gaps.
 
 ## Sources
 

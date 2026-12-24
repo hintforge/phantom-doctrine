@@ -17,11 +17,11 @@ _spoiler: story · enemy-tier: 3_
 
 ## Recruitment / Access
 
-No recruitment mechanic documented in P1 research -- she is not a hireable Cabal agent. She personally requests the Chapter 4 Boldface rescue (see Quests below).
+No recruitment mechanic documented -- she is not a hireable Cabal agent. She personally requests the Chapter 4 Boldface rescue (see Quests below).
 
 ## Capabilities
 
-Not researched at P1 -- no combat or ability profile surfaced (she has not been documented as a fightable encounter in the base campaign).
+Not researched -- no combat or ability profile surfaced (she has not been documented as a fightable encounter in the base campaign).
 
 ## Quests
 

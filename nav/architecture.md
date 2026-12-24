@@ -24,10 +24,10 @@ vector-extensions: npcs, factions, paths
 
 ## Zone Graph
 
-**Game-type label:** hub-and-spoke-with-dungeons -- **CONFIRMED at P1.** The Hideout (Cabal HQ) is a persistent hub with facility screens; individual tactical missions are self-contained, algorithmically-populated maps reached from the strategic World Map.
+**Game-type label:** hub-and-spoke-with-dungeons -- **CONFIRMED.** The Hideout (Cabal HQ) is a persistent hub with facility screens; individual tactical missions are self-contained, algorithmically-populated maps reached from the strategic World Map.
 _source: deep-research P1 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 5 sources, 2 languages]
 
-**Localization-mechanism class:** map-system -- **CONFIRMED at P1.** A strategic World Map (hotkey `M`) is the mission-select/navigation layer; no landmark-based navigation exists.
+**Localization-mechanism class:** map-system -- **CONFIRMED.** A strategic World Map (hotkey `M`) is the mission-select/navigation layer; no landmark-based navigation exists.
 _source: deep-research P1 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 4 sources, 2 languages]
 
 **Entry node:** `hideout_hub` (The Hideout / Cabal HQ) -- the strategic hub the player returns to between missions; the very first mission played is whichever Chapter-1 zone matches the player's starting-agency choice (see Chapter <-> Zone Mapping).
@@ -116,7 +116,7 @@ _source: LordRedStone Steam datamined mission-file guide, 2026-08-18 · capture:
 | c7_searstower | c7_iceberg | story-gate | one-way | always | none | -- |
 | c7_iceberg | ending | story-gate | one-way | finale | permanent (point-of-divergence) | *The End?* difficulty achievements |
 | c7_iceberg | c8_killtaipan | story-gate | one-way | Extended campaign only | permanent | *The Whole Truth* |
-| c8_killtaipan | epilogue | story-gate | one-way | finale | permanent | Extended-campaign true ending; fixed team, no named mastermind confirmed by P2 research |
+| c8_killtaipan | epilogue | story-gate | one-way | finale | permanent | Extended-campaign true ending; fixed team, no named mastermind confirmed |
 
 _source: deep-research P1 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_ [Confirmed: 4 sources]
 
@@ -159,16 +159,16 @@ _source: deep-research P1 2026-08-18 · capture: web_fetch · confidence: high �
 
 ### Save stations
 
-Not zone-based -- Phantom Doctrine uses `F5`/`F9` quicksave/quickload plus autosave slots (confirmed present on disk: `pdsauto0-2`, `pdtauto0-2`), not in-mission checkpoint locations. **Autosave triggers -- CONFIRMED at P2:** an autosave is written at the start of each combat turn during tactical missions (the game "keeps auto saves of the last three combat turns") and on day-advance at the World Map strategic layer (last three game days). Manual mid-mission saving is available except in Ironman mode.
+Not zone-based -- Phantom Doctrine uses `F5`/`F9` quicksave/quickload plus autosave slots (confirmed present on disk: `pdsauto0-2`, `pdtauto0-2`), not in-mission checkpoint locations. **Autosave triggers -- CONFIRMED:** an autosave is written at the start of each combat turn during tactical missions (the game "keeps auto saves of the last three combat turns") and on day-advance at the World Map strategic layer (last three game days). Manual mid-mission saving is available except in Ironman mode.
 _source: deep-research P2 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_ [Confirmed: 2 sources, 1 language]
 
 ### Fast-travel network
 
-N/A -- confirmed at P1, re-confirmed at P2 with no exception found. Missions are launched directly from the World Map (strategic layer), not traveled to on foot; there is no separate fast-travel system to document.
+N/A -- confirmed, re-confirmed at P2 with no exception found. Missions are launched directly from the World Map (strategic layer), not traveled to on foot; there is no separate fast-travel system to document.
 
 ### Hub access
 
-Confirmed at P1: the player returns to The Hideout between missions automatically; the World Map (`M` key, two-way hub-spoke edge to every mission and to the Hideout) is the sole navigation layer. **Base relocation -- CONFIRMED at P2 (structural, affects the hub node itself, not just `hideout_hub`'s internal content):** the Hideout is not a fixed node -- danger accumulates toward a threshold; at the cap the base is raided (money lost, agents possibly captured) and the player is prompted to relocate to a new hideout candidate, initiated from Analytics or by clicking a candidate on the World Map. A "clean" hideout costs ~$8000; a candidate with the danger bar already ~halfway is cheaper (~$2000). Once abandoned, a hideout cannot be reused. This means `hideout_hub` is best understood as a persistent *role* in the zone graph (always the one hub node, always reached the same way) rather than a fixed place -- full facility/evolution detail lives in `nav/hideout_hub.md`.
+Confirmed: the player returns to The Hideout between missions automatically; the World Map (`M` key, two-way hub-spoke edge to every mission and to the Hideout) is the sole navigation layer. **Base relocation -- CONFIRMED at P2 (structural, affects the hub node itself, not just `hideout_hub`'s internal content):** the Hideout is not a fixed node -- danger accumulates toward a threshold; at the cap the base is raided (money lost, agents possibly captured) and the player is prompted to relocate to a new hideout candidate, initiated from Analytics or by clicking a candidate on the World Map. A "clean" hideout costs ~$8000; a candidate with the danger bar already ~halfway is cheaper (~$2000). Once abandoned, a hideout cannot be reused. This means `hideout_hub` is best understood as a persistent *role* in the zone graph (always the one hub node, always reached the same way) rather than a fixed place -- full facility/evolution detail lives in `nav/hideout_hub.md`.
 _source: deep-research P2 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 2 languages]
 
 ## Locks and Keys
@@ -191,9 +191,9 @@ _source: deep-research P2 2026-08-18 · capture: web_fetch · confidence: high �
 True item-keyed gates: the Glasgow key, the MK-ULTRA blueprints, the Marquis/Beholder cargo device, and the Control Phrase mind-control device. Everything else is a soft gate (lockpick, disguise, money, timer, skill) or a story-flag gate (solved dossiers, required tech upgrades).
 _source: deep-research P2 2026-08-18 · capture: web_fetch · confidence: high · enemy-tier: 1 · puzzle-tier: 0 · category: mainline · spoiler: progression_ [Confirmed: 3 sources, 2 languages]
 
-## DLC (out of P1 scope -- named here only)
+## DLC (named here only)
 
-- Halloween Scare Tactics DLC (free) -- out of P1 scope; covered in P3 if ever run. P3 was skipped at setup (judged low value: this is the only DLC, and it's a small free seasonal pack, not a story/zone expansion). Confirmed at P1: cosmetic-only (swaps pumpkins/bat-wing liquor/horror magazines into existing maps; no new missions).
+- Halloween Scare Tactics DLC (free) -- out of P1 scope; covered in P3 if ever run. P3 was skipped at setup (judged low value: this is the only DLC, and it's a small free seasonal pack, not a story/zone expansion). Confirmed: cosmetic-only (swaps pumpkins/bat-wing liquor/horror magazines into existing maps; no new missions).
 - Deluxe Edition Upgrade (soundtrack + artbook) -- not gameplay content, needs no corpus coverage.
 
 ## Sources

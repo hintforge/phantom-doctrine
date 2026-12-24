@@ -40,7 +40,7 @@ See `../achievements.md`.
 
 ## Combat
 
-Encountered as a hostile agent only in the Extended-campaign variant of `c5_numbers_station`. No further tactical/weakness detail surfaced by P2 research.
+Encountered as a hostile agent only in the Extended-campaign variant of `c5_numbers_station`. No further tactical/weakness detail surfaced.
 
 ## Missability
 

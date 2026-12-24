@@ -19,7 +19,7 @@ Not recruitable -- captured via the Chapter 3 mission, not hired through normal 
 
 ## Capabilities
 
-Not researched at P1 -- no perk/ability profile for a captured/brainwashed Tai-Pan.
+Not researched -- no perk/ability profile for a captured/brainwashed Tai-Pan.
 
 ## Quests
 
@@ -34,7 +34,7 @@ _spoiler: late-game · enemy-tier: 2_
 
 ## Combat
 
-Chapter 3 encounter is a capture (non-lethal takedown), not a standard kill fight -- tactical requirement is Actor-perk disguised agents and zero alarm raised for the *No One Noticed* achievement. Chapter 8 is a standard combat encounter (Extended-only) -- weakness/phase detail not researched at P1.
+Chapter 3 encounter is a capture (non-lethal takedown), not a standard kill fight -- tactical requirement is Actor-perk disguised agents and zero alarm raised for the *No One Noticed* achievement. Chapter 8 is a standard combat encounter (Extended-only) -- weakness/phase detail not researched.
 
 ## Missability
 
