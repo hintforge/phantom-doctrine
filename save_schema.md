@@ -38,7 +38,7 @@ live play), **gated** (spoiler / unresolved -- see below), **dead** (serializes
 |---|---|---|---|
 | `uniqueid` | id | confirmed for renames (save diff, next row); rehires and rerolls candidate | **The ONLY stable per-agent key** (`default_avatar_us_male`, `generated_agent_51`, `story_agent_lamster`). Survives renames, rehires and codename rerolls. Match your notes on this. |
 | `firstname` / `lastname` | **volatile** | confirmed (diff of two saves, 2026-09-16) | Real name -- **NOT stable, do not key on it.** The in-game new-identity mechanic rewrites it: two agents matched on `uniqueid` (`default_avatar_us_male` and `generated_agent_51`) changed names between saves while base stats, background, nationality and portraitid stayed unchanged. An agent who "vanished" from a name search is almost always renamed, not gone. |
-| `codename` | id | candidate | Internal token (`generated_agent_NNN` or `false`). **The display codename (for example, Lamster) is NOT in the save** -- map via a screenshot or the player's own notes. |
+| `codename` | id | confirmed (2026-12-25: 25 of 25 agents checked against names read on screen) | A token, not the name on screen -- **but the game's own text turns it into the name.** Look the token up under `TacticalGUI_Characters` in `IWTB/Content/Localization/Game/en/Game.locres` (inside `pakchunk0`): `generated_agent_39` = Chinbit. **When `codename` is empty, look up the agent's `uniqueid` instead** (`story_agent_lamster` = Lamster). Trap: when `codename` is filled, the `uniqueid` gives a different agent's name. |
 | `hirestate` | live | candidate | `HiredByPlayer` / `OnPlayerHireList` / `HiredByEnemy` / `NotInitialized` / `OutOfLoop`. |
 | `HP` | volatile | candidate | Live current HP (the one live stat on the parent tag). Lags the game -- an agent read 49 in a save while a fresher read showed 18. |
 | `Stats` `Stat_A/B/C/D` | **base** | confirmed (2026-08-21 screenshot solve; 12 dossier cross-checks) | **A=Circulatory, B=Respiratory, C=Sensory, D=Motoric** (verified 2026-08-21, 3-agent screenshot solve). ALWAYS pre-compound base, for every agent, hired or not -- it only *looks* current on an agent with zero compounds. Current = base + applied compounds (see below) or a dossier screenshot. Never report these as an agent's stats directly. |
@@ -139,10 +139,15 @@ Placed world objects serialize as `<GridObj>`. The loot-bearing ones carry a
 `<GridObj>` uses world units; `<tchar>` uses tile indices. **tile = world / 60**
 (verified: every container on `L093_ESCI_soviet_blocks` divided to a clean
 integer, and the range matched the player agents' own `xloc`/`yloc`).
-Floor from `actor_zloc`: `~0` = floor 0, `~305` = floor 1, `~600` = floor 2
-(matches `<tchar zloc="0|1|2">`). Confidence medium: one map, one sample.
-Re-verify the divisor on a second map before trusting it blindly. Check:
-candidate (calibrated inside one save, not against the game screen).
+Floor from `actor_zloc`: `~0` = floor 0, `~305` = floor 1, `~600` = floor 2.
+Both rules hold on a second map, `L058_WSCO_bookmakers` (2026-12-25: every
+container divides to a clean integer; heights 0-5, 300 and 605).
+
+**`<tchar>` `zloc` is already the floor number: 0, 1 or 2. Never convert it as a
+height** -- 1 and 2 are both near 0, so everyone lands on the ground floor. Seven
+saves of that map have the player's two agents on floors 0, 1 and 2, always both
+on the same floor. Check: candidate (read inside the saves, not against the game
+screen; two agents on different floors at once has not been seen in a save).
 
 **Read your own agents' positions** from `<tchar Side="HumanPlayer">` to convert
 a container tile into a direction to walk. Check: candidate (the `HumanPlayer` side read from the save

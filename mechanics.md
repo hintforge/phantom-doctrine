@@ -1,7 +1,7 @@
 # Phantom Doctrine -- Mechanics Reference
 
 **status:** research-integrated
-**last_reconciled:** 2026-08-18 (P2)
+**last_reconciled:** 2026-12-25
 
 Core game-system rules. Phantom Doctrine is a turn-based tactical espionage game (CreativeForge Games, 2018) built around several interacting systems -- the Investigation Board, agency choice, disguises, interrogation/brainwashing, roster management, HQ facilities, crafting, and difficulty all cross-reference each other in play.
 
@@ -12,6 +12,7 @@ Two separate per-turn resources, both shown on every agent dossier:
 - **Action Points (AP)** -- spent on movement and general actions. Every agent starts with 2.
 - **Fire Points (FP)** -- spent specifically on combative actions, most commonly firing a weapon; some abilities cost both AP and FP together. Every agent starts with just **1**. Weapon fire modes cost FP at different rates (e.g. a single aimed shot costs 1 FP + ammo; full-auto costs 1 AP + 1 FP) -- the practical effect is that a 1-FP agent can generally only take one real offensive action per turn before running dry, even with AP left over.
 - FP (and AP) can be raised past their starting value via **Body Engineering**, not via leveling: 150 Circulatory grants 2 FP, 200 Circulatory grants 3 FP; 100 Motoric grants 3 AP, 140 Motoric grants 4 AP (see `items/abilities.md` "Body Engineering" for the full compound table used to hit these thresholds).
+- **Max HP and Max Awareness follow Circulatory too:** each moves by half of the change in Circulatory, rounded. All 16 treatment-screen readings on record fit. On that screen trust the change in Max Awareness, not the total it shows; read the total on the agent's dossier. Readings: `items/abilities.md`, "Max HP and Max Awareness are DERIVED FROM CIRCULATORY".
 
 _source: live-play WebSearch 2026-08-20 (gamepressure.com "Action points" / "Gameplay mechanics" guides, Steam Community discussion) · capture: web_fetch · confidence: high (matches the AP/FP thresholds already independently sourced in the Body Engineering compound table) · enemy-tier: 0 · puzzle-tier: 0 · category: mainline · spoiler: none_
 
